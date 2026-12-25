@@ -1,0 +1,6 @@
+{
+  "name": "WaveRip Studio - YouTube MP3 & Batch Downloader",
+  "description": "Clean, high-fidelity YouTube audio extractor with batch queue processing, full playlist downloader, bitrate controls, and download speed throttle management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
